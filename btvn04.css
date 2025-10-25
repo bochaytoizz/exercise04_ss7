@@ -1,0 +1,38 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+.container{
+     gap: 10px;
+    display: grid;
+   width: 80%;
+   
+}
+.box{
+    color: white;
+padding-top: 10px;
+padding-left: 10px;
+}
+.box1{
+    background-color: #3498db;
+    grid-column: span 3;
+    padding-bottom: 10px;
+}
+.box2{
+    background-color: #2fcc71;
+     padding-bottom: 200px;
+}
+.box3{
+    background-color: #e74b3c;
+        grid-column: span 2;
+         padding-bottom: 200px;
+}
+.box4{
+    background-color: #9b59b6;
+    grid-column: span 3;
+    padding-bottom: 10px;
+}
